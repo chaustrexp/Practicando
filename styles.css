@@ -21,3 +21,39 @@ header {
     background-color: #555;
     border-radius: 4px;
 }
+
+main {
+    padding: 2rem;
+}
+
+#inscripciones {
+    background-color: #f4f4f4;
+    padding: 2rem;
+    border-radius: 8px;
+    margin-top: 2rem;
+    text-align: center;
+}
+
+#btn-inscribirse {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#btn-inscribirse:hover {
+    background-color: #0056b3;
+}
+
+/* Diseño Responsive */
+@media (max-width: 600px) {
+    #inscripciones {
+        padding: 1rem;
+    }
+    header {
+        text-align: center;
+    }
+}
